@@ -1,0 +1,6 @@
+analysis of small section(maybe 1 store)
+analysis of a category split into stores.
+
+cache analysis results
+
+redo caching of all cleaning steps

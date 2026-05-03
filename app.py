@@ -1,7 +1,7 @@
 from dash import Dash, html, dcc, callback, Output, Input
 import plotly.express as px
 import pandas as pd
-from data import read_clean
+from spendviz.data import read_clean
 df = read_clean('eksport-1')
 df_summed = df.groupby('date').sum()
 fig = px.line(df_summed, x=df_summed.index, y="balance", markers=True, hover_data=["amount", "source"])
